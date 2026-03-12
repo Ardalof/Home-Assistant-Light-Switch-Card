@@ -1,0 +1,1 @@
+# Home-Assistant-Light-Switch-Card
